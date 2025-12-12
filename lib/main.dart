@@ -1,6 +1,7 @@
 //importation des packages necessaires
 
 import "package:app_ingc2/pages/page_acceuil.dart";
+import "package:app_ingc2/pages/page_parametre.dart";
 import "package:app_ingc2/pages/page_profil.dart";
 import "package:flutter/material.dart";
 
@@ -21,6 +22,7 @@ class MonApplication extends StatelessWidget {
     routes: { //Definition des routes pour la navigation entre les pages
       "/Acceuil": (context) => const PageAcceuil(),
       "/Profil":(context) => const PageProfil(),
+      "Parametres":(context) => const PageParametre(),
     },
     //Gestion des routes inconnues, redirection vers la page d'accueil
     onUnknownRoute: (settings) => MaterialPageRoute(
